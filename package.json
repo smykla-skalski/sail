@@ -46,7 +46,7 @@
     "eslint-plugin-svelte": "3.24.1",
     "globals": "17.14.0",
     "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "oxlint-tsgolint": "7.0.2008",
     "prettier": "3.10.1",
     "prettier-plugin-svelte": "4.1.1",
     "svelte-check": "4.7.8",
