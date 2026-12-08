@@ -44,7 +44,7 @@
     "axe-core": "4.14.1",
     "eslint": "10.16.0",
     "eslint-plugin-svelte": "3.24.1",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2008",
     "prettier": "3.10.1",
