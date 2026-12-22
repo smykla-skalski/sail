@@ -52,7 +52,7 @@
     "svelte-check": "4.8.0",
     "typescript": "5.9.3",
     "typescript-eslint": "8.75.0",
-    "vite": "8.4.2"
+    "vite": "8.4.3"
   },
   "overrides": {
     "@puppeteer/browsers": "^3.2.3",
