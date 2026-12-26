@@ -28,7 +28,7 @@ toml_edit = "0.25"
 jsonc-parser = { version = "0.34", features = ["cst", "serde_json"] }
 sha2 = "0.11"
 dunce = "1.0.5"
-tauri-plugin-wdio = { version = "1", optional = true }
+tauri-plugin-wdio = { version = "2", optional = true }
 tauri-plugin-wdio-webdriver = { version = "1", optional = true }
 tauri-plugin-dialog = "2"
 notify-rust = "4.18.1"
