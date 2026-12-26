@@ -40,7 +40,7 @@
     "@wdio/mocha-framework": "9.33.1",
     "@wdio/spec-reporter": "9.33.1",
     "@wdio/tauri-plugin": "2.0.0",
-    "@wdio/tauri-service": "1.5.1",
+    "@wdio/tauri-service": "2.0.0",
     "axe-core": "4.14.1",
     "eslint": "10.17.0",
     "eslint-plugin-svelte": "3.24.1",
