@@ -57,7 +57,7 @@
   "overrides": {
     "@puppeteer/browsers": "^3.2.3",
     "deepmerge-ts": "^8.0.2",
-    "diff": "^9.0.0",
+    "diff": "^10.0.0",
     "encoding-sniffer": "^1.0.2",
     "glob": "^13.0.6",
     "mocha": "^11.8.0",
